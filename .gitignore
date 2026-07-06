@@ -1,0 +1,11 @@
+# Ignore all slideshow images
+/images/*.jpg
+/images/*.jpeg
+/images/*.png
+/images/*.gif
+/images/*.webp
+/images/*.avif
+/images/*.bmp
+
+# Keep the images folder
+!/images/.gitkeep
